@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "ATV12",
+    "slug": "ATV12",
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "0c672382-eff8-4b76-92c9-4ae9c1c18dd9"
+      }
+    }
+  }
+}
